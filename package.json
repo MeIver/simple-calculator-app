@@ -1,0 +1,12 @@
+{
+    "name": "simple-calculator-app",
+    "version": "1.0.0",
+    "description": "A simple calculator application",
+    "main": "calculator.js",
+    "scripts": {
+        "test": "node test.js"
+    },
+    "keywords": ["calculator", "javascript", "web"],
+    "author": "Developer",
+    "license": "MIT"
+}

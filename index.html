@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .calculator {
+            background-color: #2c3e50;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            max-width: 400px;
+            width: 100%;
+        }
+        
+        .display {
+            background-color: #34495e;
+            color: white;
+            font-size: 2.5rem;
+            padding: 20px;
+            text-align: right;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            min-height: 80px;
+            word-wrap: break-word;
+            overflow: hidden;
+        }
+        
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+        
+        button {
+            border: none;
+            padding: 20px;
+            font-size: 1.5rem;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: white;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        button:active {
+            transform: translateY(0);
+        }
+        
+        .number {
+            background-color: #3498db;
+        }
+        
+        .number:hover {
+            background-color: #2980b9;
+        }
+        
+        .operation {
+            background-color: #e74c3c;
+        }
+        
+        .operation:hover {
+            background-color: #c0392b;
+        }
+        
+        .equals {
+            background-color: #2ecc71;
+        }
+        
+        .equals:hover {
+            background-color: #27ae60;
+        }
+        
+        .clear {
+            background-color: #f39c12;
+        }
+        
+        .clear:hover {
+            background-color: #d35400;
+        }
+        
+        .delete {
+            background-color: #9b59b6;
+        }
+        
+        .delete:hover {
+            background-color: #8e44ad;
+        }
+        
+        .span-two {
+            grid-column: span 2;
+        }
+        
+        .instructions {
+            color: white;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 480px) {
+            .calculator {
+                padding: 20px;
+            }
+            .display {
+                font-size: 2rem;
+                padding: 15px;
+            }
+            button {
+                padding: 15px;
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="calculator">
+        <div class="display" data-display>0</div>
+
+        <div class="buttons">
+            <button class="clear span-two" data-clear>AC</button>
+            <button class="delete" data-delete>DEL</button>
+            <button class="operation" data-operation>÷</button>
+
+            <button class="number" data-number>7</button>
+            <button class="number" data-number>8</button>
+            <button class="number" data-number>9</button>
+            <button class="operation" data-operation>×</button>
+
+            <button class="number" data-number>4</button>
+            <button class="number" data-number>5</button>
+            <button class="number" data-number>6</button>
+            <button class="operation" data-operation>-</button>
+
+            <button class="number" data-number>1</button>
+            <button class="number" data-number>2</button>
+            <button class="number" data-number>3</button>
+            <button class="operation" data-operation>+</button>
+
+            <button class="number span-two" data-number>0</button>
+            <button class="number" data-number>.</button>
+            <button class="equals" data-equals>=</button>
+        </div>
+
+        <div class="instructions">
+            <p>Tip: You can also use your keyboard to operate the calculator</p>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+
+</html>
